@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hai H. Tran — Senior AI &amp; Software Engineer</title>
+  <meta name="description" content="Hai H. Tran is a Senior Engineer at Samsung SDS in Seoul, South Korea, specializing in multi-agent systems (Google ADK, A2A), LLMOps, and clinical deep learning.">
+  <meta name="theme-color" content="#F7F9FB" id="theme-color-meta">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Hai H. Tran — Senior AI &amp; Software Engineer">
+  <meta property="og:description" content="Over nine years of experience across multi-agent AI systems, LLMOps, and certified medical device software.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://haihongtran.github.io/">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Prevent flash of wrong theme before CSS renders -->
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = stored || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.style.colorScheme = theme;
+        var meta = document.getElementById('theme-color-meta');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0E1520' : '#F7F9FB');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Mobile Top Bar -->
+  <header class="mobile-header">
+    <div class="mobile-header-inner">
+      <a class="mobile-brand" href="#overview" translate="no">Hai H. Tran</a>
+      <div class="mobile-header-actions">
+        <button
+          type="button"
+          class="icon-button theme-toggle"
+          aria-label="Switch color theme"
+          aria-pressed="false"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#credentials">Credentials</a>
+    </nav>
+  </header>
+
+  <div class="page-shell">
+    <!-- Desktop Sticky Left Rail -->
+    <aside class="sidebar" aria-label="Profile navigation and contact">
+      <div class="sidebar-top">
+        <div class="identity">
+          <a href="#overview" class="identity-name" translate="no">Hai H. Tran</a>
+          <p class="identity-role">Senior Engineer at <span translate="no">Samsung SDS</span></p>
+          <p class="identity-location">Seoul, South Korea</p>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Page sections">
+          <a class="nav-link is-active" href="#overview">Overview</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#publications">Publications</a>
+          <a class="nav-link" href="#education">Education</a>
+          <a class="nav-link" href="#credentials">Credentials</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="contact-list">
+          <div class="contact-email-row">
+            <a class="contact-link" href="mailto:haitranhong145@gmail.com" translate="no">haitranhong145@gmail.com</a>
+            <button
+              type="button"
+              class="copy-button"
+              id="copy-email-btn"
+              data-copy="haitranhong145@gmail.com"
+              aria-label="Copy email address"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span class="copy-label">Copy</span>
+            </button>
+          </div>
+          <a class="contact-link" href="https://www.linkedin.com/in/haihongtran/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="contact-link" href="https://github.com/haihongtran" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="contact-link" href="Profile.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+        </div>
+
+        <div class="sidebar-utilities">
+          <button
+            type="button"
+            class="theme-switch-button theme-toggle"
+            aria-label="Switch color theme"
+            aria-pressed="false"
+          >
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="theme-label">Dark theme</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <main id="main-content" class="main-content">
+      <!-- Overview / Hero -->
+      <section id="overview" class="hero-section">
+        <h1 class="hero-headline">
+          Building production multi-agent AI systems, LLMOps infrastructure, and certified medical software.
+        </h1>
+
+        <p class="hero-summary">
+          With over nine years of experience in AI and engineering, I currently work as a Senior Engineer at
+          <span translate="no">Samsung SDS</span> in Seoul, developing multi-agent systems using
+          <span translate="no">Google ADK</span> and the <span translate="no">A2A</span> protocol.
+          Previously, I co-founded <span translate="no">ASLEEP</span>, built its core sound-based sleep staging
+          deep learning technology, and led the creation and <span translate="no">MFDS</span> registration of
+          <span translate="no">Apnotrack</span>, a certified Software as a Medical Device.
+        </p>
+
+        <!-- Signature Visual Element: Proportional 2014–2026 Career Arc -->
+        <div class="career-arc" aria-label="Career trajectory from 2014 to present">
+          <div class="career-arc-header">
+            <span class="career-arc-title">Career Trajectory</span>
+            <span class="career-arc-span">2014–Present</span>
+          </div>
+
+          <div class="career-arc-track" role="group" aria-label="Filter experience by career era">
+            <button type="button" class="arc-segment arc-systems" data-era="systems" aria-pressed="false" style="--flex-weight: 3.5;">
+              <span class="arc-bar" aria-hidden="true"></span>
+              <span class="arc-meta">
+                <span class="arc-years">2014–2017</span>
+                <span class="arc-label">Hardware &amp; Embedded</span>
+              </span>
+            </button>
+            <button type="button" class="arc-segment arc-research" data-era="research" aria-pressed="false" style="--flex-weight: 2.8;">
+              <span class="arc-bar" aria-hidden="true"></span>
+              <span class="arc-meta">
+                <span class="arc-years">2017–2020</span>
+                <span class="arc-label">KAIST Research</span>
+              </span>
+            </button>
+            <button type="button" class="arc-segment arc-medical" data-era="medical" aria-pressed="false" style="--flex-weight: 4.0;">
+              <span class="arc-bar" aria-hidden="true"></span>
+              <span class="arc-meta">
+                <span class="arc-years">2020–2024</span>
+                <span class="arc-label">ASLEEP &amp; Medical AI</span>
+              </span>
+            </button>
+            <button type="button" class="arc-segment arc-agents" data-era="agents" aria-pressed="false" style="--flex-weight: 2.4;">
+              <span class="arc-bar" aria-hidden="true"></span>
+              <span class="arc-meta">
+                <span class="arc-years">2024–Present</span>
+                <span class="arc-label">Samsung SDS Agents</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-actions-mobile">
+          <a class="action-link-primary" href="mailto:haitranhong145@gmail.com">Email Hai</a>
+          <a class="action-link-secondary" href="https://www.linkedin.com/in/haihongtran/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="action-link-secondary" href="Profile.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="content-section">
+        <div class="section-header">
+          <h2>Experience</h2>
+          <div class="filter-bar" role="group" aria-label="Filter roles by domain">
+            <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All roles</button>
+            <button type="button" class="filter-chip" data-filter="agents" aria-pressed="false">Agents &amp; LLMOps</button>
+            <button type="button" class="filter-chip" data-filter="medical" aria-pressed="false">Medical AI</button>
+            <button type="button" class="filter-chip" data-filter="research" aria-pressed="false">Research</button>
+            <button type="button" class="filter-chip" data-filter="systems" aria-pressed="false">Systems</button>
+          </div>
+        </div>
+
+        <div class="experience-list">
+          <!-- Samsung SDS -->
+          <article class="org-group" data-domain="agents">
+            <header class="org-header">
+              <div>
+                <h3 class="org-name" translate="no">Samsung SDS</h3>
+                <p class="org-location">Seoul, South Korea</p>
+              </div>
+              <span class="org-tenure">Sep 2024–Present</span>
+            </header>
+
+            <div class="role-timeline">
+              <div class="role-item">
+                <div class="role-head">
+                  <h4 class="role-title">Senior Engineer, Multi-agent System Development</h4>
+                  <span class="role-dates">May 2026–Present</span>
+                </div>
+                <p class="role-description">
+                  Developing a production multi-agent system at <span translate="no">Woori Bank</span> built on
+                  <span translate="no">Google ADK</span> and the <span translate="no">A2A</span> protocol specification.
+                </p>
+                <ul class="role-tags" aria-label="Key technologies">
+                  <li translate="no">Google ADK</li>
+                  <li translate="no">A2A Protocol</li>
+                  <li>Multi-Agent Systems</li>
+                </ul>
+              </div>
+
+              <div class="role-item">
+                <div class="role-head">
+                  <h4 class="role-title">Senior Engineer, <span translate="no">LLMOps</span> Portal</h4>
+                  <span class="role-dates">May 2025–Apr 2026</span>
+                </div>
+                <p class="role-description">
+                  Built <span translate="no">LLM</span> evaluation capabilities for an enterprise
+                  <span translate="no">LLMOps</span> portal. Served as project manager coordinating a remote team of
+                  10 engineers across multiple portal modules.
+                </p>
+                <ul class="role-tags" aria-label="Key technologies">
+                  <li translate="no">LLMOps</li>
+                  <li>LLM Evaluation</li>
+                  <li>Technical PM (10 engineers)</li>
+                </ul>
+              </div>
+
+              <div class="role-item">
+                <div class="role-head">
+                  <h4 class="role-title">Senior Engineer, AI Agent Development</h4>
+                  <span class="role-dates">Sep 2024–May 2025</span>
+                </div>
+                <p class="role-description">
+                  Engineered <span translate="no">LLM</span>-based agents with a focus on context awareness and
+                  long-term memory. Designed and implemented the long-term memory module alongside APIs for
+                  memory retrieval and lifecycle management.
+                </p>
+                <ul class="role-tags" aria-label="Key technologies">
+                  <li>AI Agents</li>
+                  <li>Long-Term Memory</li>
+                  <li>Context Awareness</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- ASLEEP -->
+          <article class="org-group" data-domain="medical">
+            <header class="org-header">
+              <div>
+                <h3 class="org-name" translate="no">ASLEEP</h3>
+                <p class="org-location">Seoul, South Korea</p>
+              </div>
+              <span class="org-tenure">Sep 2020–Aug 2024</span>
+            </header>
+
+            <div class="role-timeline">
+              <div class="role-item">
+                <div class="role-head">
+                  <h4 class="role-title">Director of Medical Device</h4>
+                  <span class="role-dates">Jan 2023–Aug 2024</span>
+                </div>
+                <p class="role-description">
+                  Led development and regulatory registration of <span translate="no">Apnotrack</span>, a Software as
+                  a Medical Device (<span translate="no">SaMD</span>) product, with South Korea’s Ministry of Food and
+                  Drug Safety (<span translate="no">MFDS</span>).
+                </p>
+                <ul class="role-tags" aria-label="Key technologies">
+                  <li translate="no">SaMD</li>
+                  <li translate="no">Apnotrack</li>
+                  <li translate="no">MFDS Registration</li>
+                </ul>
+              </div>
+
+              <div class="role-item">
+                <div class="role-head">
+                  <h4 class="role-title">Core AI Researcher &amp; Engineer, Co-founder</h4>
+                  <span class="role-dates">Sep 2020–Dec 2022</span>
+                </div>
+                <p class="role-description">
+                  Co-founded <span translate="no">ASLEEP</span> and architected its core sound-based sleep staging
+                  deep learning technology. Led the end-to-end machine learning pipeline spanning clinical data
+                  collection, preprocessing, model architecture design, training, and validation.
+                </p>
+                <ul class="role-tags" aria-label="Key technologies">
+                  <li>Co-founder</li>
+                  <li>Audio Deep Learning</li>
+                  <li>Clinical AI</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- KAIST -->
+          <article class="org-group" data-domain="research">
+            <header class="org-header">
+              <div>
+                <h3 class="org-name" translate="no">Korea Advanced Institute of Science and Technology (KAIST)</h3>
+                <p class="org-location">Daejeon, South Korea</p>
+              </div>
+              <span class="org-tenure">Aug 2017–Mar 2020</span>
+            </header>
+
+            <div class="role-timeline">
+              <div class="role-item">
+                <div class="role-head">
+                  <h4 class="role-title">Research Scientist</h4>
+                  <span class="role-dates">Aug 2017–Mar 2020</span>
+                </div>
+                <p class="role-description">
+                  Conducted research in deep learning and reinforcement learning at <span translate="no">LANADA Lab</span>
+                  under the advisement of Professor <span translate="no">Yi Yung</span>.
+                </p>
+                <ul class="role-tags" aria-label="Key technologies">
+                  <li>Deep Learning</li>
+                  <li>Reinforcement Learning</li>
+                  <li translate="no">LANADA Lab</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Humax -->
+          <article class="org-group" data-domain="systems">
+            <header class="org-header">
+              <div>
+                <h3 class="org-name" translate="no">Humax Vietnam R&amp;D Center</h3>
+                <p class="org-location">Hanoi, Vietnam</p>
+              </div>
+              <span class="org-tenure">Jul 2016–Jul 2017</span>
+            </header>
+
+            <div class="role-timeline">
+              <div class="role-item">
+                <div class="role-head">
+                  <h4 class="role-title">Software Engineer</h4>
+                  <span class="role-dates">Jul 2016–Jul 2017</span>
+                </div>
+                <p class="role-description">
+                  Developed production software at <span translate="no">Humax Vietnam R&amp;D Center</span>.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Embedded Systems Lab -->
+          <article class="org-group" data-domain="systems">
+            <header class="org-header">
+              <div>
+                <h3 class="org-name">Embedded Systems &amp; Reconfigurable Computing Laboratory</h3>
+                <p class="org-location">Hanoi, Vietnam</p>
+              </div>
+              <span class="org-tenure">Jan 2014–Jun 2016</span>
+            </header>
+
+            <div class="role-timeline">
+              <div class="role-item">
+                <div class="role-head">
+                  <h4 class="role-title">Research Assistant</h4>
+                  <span class="role-dates">Jan 2014–Jun 2016</span>
+                </div>
+                <p class="role-description">
+                  Researched embedded systems and hardware-efficient networking architectures, including
+                  <span translate="no">NetFPGA</span>-based <span translate="no">OpenFlow</span> switching.
+                </p>
+                <ul class="role-tags" aria-label="Key technologies">
+                  <li translate="no">NetFPGA</li>
+                  <li translate="no">OpenFlow</li>
+                  <li>Embedded Systems</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Publications Section -->
+      <section id="publications" class="content-section">
+        <div class="section-header">
+          <h2>Selected Publications</h2>
+        </div>
+
+        <ol class="publication-list">
+          <li class="publication-item">
+            <a
+              class="publication-link"
+              href="https://doi.org/10.2196/46216"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Prediction of Sleep Stages Via Deep Learning Using Smartphone Audio Recordings in Home Environments: Model Development and Validation
+            </a>
+            <div class="publication-meta">
+              <span class="publication-venue">Journal of Medical Internet Research (JMIR)</span>
+              <span class="publication-year">2023</span>
+            </div>
+          </li>
+          <li class="publication-item">
+            <a
+              class="publication-link"
+              href="https://openreview.net/pdf?id=mIRztWMsVJ"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Sound-Based Sleep Staging By Exploiting Real-World Unlabeled Data
+            </a>
+            <div class="publication-meta">
+              <span class="publication-venue"><span translate="no">ICLR</span> Workshop on Time Series Representation Learning for Health (<span translate="no">TSRL4H</span>), Oral</span>
+              <span class="publication-year">2023</span>
+            </div>
+          </li>
+          <li class="publication-item">
+            <a
+              class="publication-link"
+              href="https://pubmed.ncbi.nlm.nih.gov/35783665/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              End-to-End Sleep Staging Using Nocturnal Sounds from Microphone Chips for Mobile Devices
+            </a>
+            <div class="publication-meta">
+              <span class="publication-venue">Nature and Science of Sleep</span>
+              <span class="publication-year">2022</span>
+            </div>
+          </li>
+          <li class="publication-item">
+            <a
+              class="publication-link"
+              href="https://pubmed.ncbi.nlm.nih.gov/35002345/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Confidence-Based Framework Using Deep Learning for Automated Sleep Stage Scoring
+            </a>
+            <div class="publication-meta">
+              <span class="publication-venue">Nature and Science of Sleep</span>
+              <span class="publication-year">2021</span>
+            </div>
+          </li>
+          <li class="publication-item">
+            <a
+              class="publication-link"
+              href="https://ieeexplore.ieee.org/document/9412249"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Enlarging Discriminative Power by Adding an Extra Class in Unsupervised Domain Adaptation
+            </a>
+            <div class="publication-meta">
+              <span class="publication-venue">International Conference on Pattern Recognition (<span translate="no">ICPR</span>)</span>
+              <span class="publication-year">2020</span>
+            </div>
+          </li>
+          <li class="publication-item">
+            <a
+              class="publication-link"
+              href="https://www.ijcai.org/Proceedings/2019/0481.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Solving Continual Combinatorial Selection via Deep Reinforcement Learning
+            </a>
+            <div class="publication-meta">
+              <span class="publication-venue">International Joint Conference on Artificial Intelligence (<span translate="no">IJCAI</span>)</span>
+              <span class="publication-year">2019</span>
+              <a
+                class="publication-aux-link"
+                href="https://arxiv.org/abs/1909.03638"
+                target="_blank"
+                rel="noopener noreferrer"
+                translate="no"
+              >arXiv</a>
+            </div>
+          </li>
+          <li class="publication-item">
+            <a
+              class="publication-link"
+              href="https://doi.org/10.1109/ATC.2016.7764821"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Hardware-Efficient Implementation of <span translate="no">WFQ</span> Algorithm on <span translate="no">NetFPGA</span>-Based <span translate="no">OpenFlow</span> Switch
+            </a>
+            <div class="publication-meta">
+              <span class="publication-venue"><span translate="no">IEEE</span> International Conference on Advanced Technologies for Communications (<span translate="no">ATC</span>)</span>
+              <span class="publication-year">2016</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="content-section">
+        <div class="section-header">
+          <h2>Education</h2>
+        </div>
+
+        <div class="education-list">
+          <div class="education-item">
+            <div class="education-main">
+              <h3 class="education-school" translate="no">Korea Advanced Institute of Science and Technology (KAIST)</h3>
+              <p class="education-degree">Master of Science, Electrical Engineering</p>
+            </div>
+            <span class="education-years">2017–2019</span>
+          </div>
+
+          <div class="education-item">
+            <div class="education-main">
+              <h3 class="education-school" translate="no">Hanoi University of Science and Technology (HUST)</h3>
+              <p class="education-degree">Bachelor of Engineering, Electrical &amp; Electronics Engineering</p>
+            </div>
+            <span class="education-years">2011–2016</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Credentials, Skills & Languages -->
+      <section id="credentials" class="content-section">
+        <div class="section-header">
+          <h2>Skills, Certifications &amp; Languages</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="credential-block">
+            <h3 class="credential-heading">Core Expertise</h3>
+            <ul class="plain-list">
+              <li translate="no">A2A Protocol</li>
+              <li translate="no">Google Agent Development Kit (ADK)</li>
+              <li translate="no">LLM Engineering &amp; LLMOps</li>
+              <li>Multi-Agent Systems &amp; Long-Term Memory</li>
+              <li>Deep Learning &amp; Reinforcement Learning</li>
+              <li>Medical Device Software (<span translate="no">SaMD</span>)</li>
+            </ul>
+          </div>
+
+          <div class="credential-block">
+            <h3 class="credential-heading">Certifications</h3>
+            <ul class="plain-list">
+              <li>AI Engineer Agentic Track: Agent &amp; <span translate="no">MCP</span></li>
+              <li>AI Engineering Core Track: <span translate="no">LLM</span> Engineering, <span translate="no">RAG</span>, <span translate="no">QLoRA</span>, Agents</li>
+            </ul>
+          </div>
+
+          <div class="credential-block">
+            <h3 class="credential-heading">Languages</h3>
+            <dl class="language-list">
+              <div class="language-row">
+                <dt>Vietnamese</dt>
+                <dd>Native or Bilingual</dd>
+              </div>
+              <div class="language-row">
+                <dt>English</dt>
+                <dd>Full Professional</dd>
+              </div>
+              <div class="language-row">
+                <dt>Korean</dt>
+                <dd>Professional Working</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p class="footer-note">
+          <span translate="no">Hai H. Tran</span>, Seoul, South Korea
+        </p>
+        <div class="footer-links">
+          <a href="mailto:haitranhong145@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/haihongtran/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/haihongtran" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Live region for clipboard announcements -->
+  <div class="sr-only" role="status" aria-live="polite" id="status-announcer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
